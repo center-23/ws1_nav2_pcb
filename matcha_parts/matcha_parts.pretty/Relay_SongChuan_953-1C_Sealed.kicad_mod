@@ -1,0 +1,209 @@
+(footprint "Relay_SongChuan_953-1C_Sealed"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "K"
+		(at 0 -17.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f078baf2-3344-478f-8ce8-18788f9d547e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Relay_SongChuan_953-1C_Sealed"
+		(at 0 17.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2548cea3-a841-4ce5-be46-6a53ec93c15f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "56e664d6-09e7-4d33-b385-e4623c0e5a7b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Song Chuan 953 series, 1 Form C, 1 common terminal, sealed (953-1C-xDG-1). Drilling plan from datasheet (bottom view), mirrored to top view."
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7b30cd29-1dcf-4733-8986-208923896d1d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(tags "relay SPDT 953 Song Chuan 30A")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -13.7 -15.9)
+			(xy 13.7 -15.9)
+			(xy 13.7 -3.3)
+			(xy 8.2 -3.3)
+			(xy 8.2 15.9)
+			(xy -11.2 15.9)
+			(xy -11.2 1.7)
+			(xy -13.7 1.7)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "faa3642f-cf28-4f9d-b5ce-7a702a569994")
+	)
+	(fp_poly
+		(pts
+			(xy -13.82 -16.02)
+			(xy 13.82 -16.02)
+			(xy 13.82 -3.18)
+			(xy 8.32 -3.18)
+			(xy 8.32 16.02)
+			(xy -11.32 16.02)
+			(xy -11.32 1.82)
+			(xy -13.82 1.82)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d57fae4f-e8aa-496c-b476-2ba29a1c84b8")
+	)
+	(fp_rect
+		(start -14.2 -16.4)
+		(end 14.2 16.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2eac4afc-8eb6-4295-a6e3-766385ccb821")
+	)
+	(fp_text user "NC"
+		(at 4.0 -13.3 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b8b41799-1aa8-4f9c-bcc5-c7afd85ebf0d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "NO"
+		(at 4.0 -5.7 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "08a958ea-fe76-4ec5-98b1-8fe71b9815a1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "COM"
+		(at -4.9 -3.16 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "56389867-8d84-4c90-84f6-e0c46625b238")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "COIL"
+		(at -0.45 12.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8ffda1fe-33ad-4b47-bb6c-a186a09052c1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c6c83007-7b65-4b18-8383-c027dbdcf2e4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "12" thru_hole circle
+		(at 8.45 -13.3)
+		(size 4.0 4.0)
+		(drill 2.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "406a6ff7-5d13-4e3e-871e-4d25534e36d9")
+	)
+	(pad "14" thru_hole circle
+		(at 8.45 -5.7)
+		(size 4.0 4.0)
+		(drill 2.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "636e625e-5dce-4b12-9b1f-64c97e11b979")
+	)
+	(pad "11" thru_hole circle
+		(at -9.35 -3.16)
+		(size 4.0 4.0)
+		(drill 2.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7cc6a3fd-5f6d-47e9-b519-9f8a81db52b5")
+	)
+	(pad "A1" thru_hole circle
+		(at 4.65 9.5)
+		(size 2.0 2.0)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "26caecda-044a-485c-87cc-a37bb57d8007")
+	)
+	(pad "A2" thru_hole circle
+		(at -5.55 9.5)
+		(size 2.0 2.0)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9629b30b-0169-410f-b86a-884bff559b4b")
+	)
+	(embedded_fonts no)
+)

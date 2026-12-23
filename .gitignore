@@ -1,0 +1,19 @@
+# KiCad
+.history/
+*-backups/
+*.kicad_prl
+*.bak*
+*-bak
+_autosave-*
+fp-info-cache
+~*.lck
+DRC.rpt
+
+# 製造用データ（KiCadから作り直せる）
+*.gbr
+*.gbrjob
+*.drl
+*.zip
+
+# 一時ファイル
+_to_delete/
