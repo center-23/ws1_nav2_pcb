@@ -1,5 +1,4 @@
 import sys,os,math,csv,re
-sys.path.insert(0,os.path.expanduser('~/work'))
 from sexp import *
 pcb=sys.argv[1]; out=sys.argv[2]
 root=parse(open(pcb,encoding='utf-8').read())
