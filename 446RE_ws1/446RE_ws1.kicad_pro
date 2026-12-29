@@ -574,11 +574,11 @@
       },
       {
         "netclass": "MOTOR",
-        "pattern": "M?+"
+        "pattern": "/Motor?/M+"
       },
       {
         "netclass": "MOTOR",
-        "pattern": "M?-"
+        "pattern": "/Motor?/M-"
       },
       {
         "netclass": "5V",

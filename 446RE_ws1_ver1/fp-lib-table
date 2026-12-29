@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "matcha_parts") (type "KiCad") (uri "${KIPRJMOD}/../matcha_parts/matcha_parts.pretty") (options "") (descr "自作フットプリント（matcha_partsフォルダ）"))
+)
