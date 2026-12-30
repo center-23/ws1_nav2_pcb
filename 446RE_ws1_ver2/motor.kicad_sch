@@ -1702,7 +1702,7 @@
 			(uuid "3a23b34e-3324-5388-9b18-dbbe4fc72b7e")
 		)
 		(instances
-			(project "446RE_ws1"
+			(project "446RE_ws1_ver2"
 				(path "/90d66dde-4c24-446a-96c9-d1be50f31bf5/6438c392-0f34-5fd8-8288-5a75ddd8e74b"
 					(reference "U4")
 					(unit 1)
@@ -1804,7 +1804,7 @@
 			(uuid "246d0e26-5e2c-5375-9a49-e58c50ce9d85")
 		)
 		(instances
-			(project "446RE_ws1"
+			(project "446RE_ws1_ver2"
 				(path "/90d66dde-4c24-446a-96c9-d1be50f31bf5/6438c392-0f34-5fd8-8288-5a75ddd8e74b"
 					(reference "#PWR1100")
 					(unit 1)
@@ -1930,7 +1930,7 @@
 			(uuid "f6b12faa-b28f-5a4b-89e2-a75c54930313")
 		)
 		(instances
-			(project "446RE_ws1"
+			(project "446RE_ws1_ver2"
 				(path "/90d66dde-4c24-446a-96c9-d1be50f31bf5/6438c392-0f34-5fd8-8288-5a75ddd8e74b"
 					(reference "R9")
 					(unit 1)
@@ -2019,7 +2019,7 @@
 			(uuid "ebd83312-8515-5cae-8883-3a7f83ae20d3")
 		)
 		(instances
-			(project "446RE_ws1"
+			(project "446RE_ws1_ver2"
 				(path "/90d66dde-4c24-446a-96c9-d1be50f31bf5/6438c392-0f34-5fd8-8288-5a75ddd8e74b"
 					(reference "#PWR1104")
 					(unit 1)
@@ -2167,7 +2167,7 @@
 			(uuid "caf68c92-6a8d-582d-9809-a008a3e15ab8")
 		)
 		(instances
-			(project "446RE_ws1"
+			(project "446RE_ws1_ver2"
 				(path "/90d66dde-4c24-446a-96c9-d1be50f31bf5/6438c392-0f34-5fd8-8288-5a75ddd8e74b"
 					(reference "R13")
 					(unit 1)
@@ -2256,7 +2256,7 @@
 			(uuid "6d7710d1-d8a3-545a-bd30-829a268e99ff")
 		)
 		(instances
-			(project "446RE_ws1"
+			(project "446RE_ws1_ver2"
 				(path "/90d66dde-4c24-446a-96c9-d1be50f31bf5/6438c392-0f34-5fd8-8288-5a75ddd8e74b"
 					(reference "#PWR1108")
 					(unit 1)
@@ -2345,7 +2345,7 @@
 			(uuid "4556ab51-caa6-5c5e-8ba0-668784af4ca9")
 		)
 		(instances
-			(project "446RE_ws1"
+			(project "446RE_ws1_ver2"
 				(path "/90d66dde-4c24-446a-96c9-d1be50f31bf5/6438c392-0f34-5fd8-8288-5a75ddd8e74b"
 					(reference "#PWR1112")
 					(unit 1)
@@ -2435,7 +2435,7 @@
 			(uuid "64cb914c-880f-5e8b-949d-a94af1e5b1a0")
 		)
 		(instances
-			(project "446RE_ws1"
+			(project "446RE_ws1_ver2"
 				(path "/90d66dde-4c24-446a-96c9-d1be50f31bf5/6438c392-0f34-5fd8-8288-5a75ddd8e74b"
 					(reference "#PWR1116")
 					(unit 1)
@@ -2562,7 +2562,7 @@
 			(uuid "f2f4211f-1fde-57a4-a7b3-71b9fe5ba55d")
 		)
 		(instances
-			(project "446RE_ws1"
+			(project "446RE_ws1_ver2"
 				(path "/90d66dde-4c24-446a-96c9-d1be50f31bf5/6438c392-0f34-5fd8-8288-5a75ddd8e74b"
 					(reference "J4")
 					(unit 1)
@@ -2672,7 +2672,7 @@
 			(uuid "4ff921ac-00a2-554f-b272-54cbbd3ed42c")
 		)
 		(instances
-			(project "446RE_ws1"
+			(project "446RE_ws1_ver2"
 				(path "/90d66dde-4c24-446a-96c9-d1be50f31bf5/6438c392-0f34-5fd8-8288-5a75ddd8e74b"
 					(reference "#PWR1120")
 					(unit 1)
@@ -2762,7 +2762,7 @@
 			(uuid "c689e40f-c226-50ba-856b-551b033e185e")
 		)
 		(instances
-			(project "446RE_ws1"
+			(project "446RE_ws1_ver2"
 				(path "/90d66dde-4c24-446a-96c9-d1be50f31bf5/6438c392-0f34-5fd8-8288-5a75ddd8e74b"
 					(reference "#PWR1124")
 					(unit 1)

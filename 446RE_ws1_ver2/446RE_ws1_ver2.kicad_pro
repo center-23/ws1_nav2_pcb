@@ -472,7 +472,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "446RE_ws1.kicad_pro",
+    "filename": "446RE_ws1_ver2.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -574,11 +574,11 @@
       },
       {
         "netclass": "MOTOR",
-        "pattern": "M?+"
+        "pattern": "/Motor?/M+"
       },
       {
         "netclass": "MOTOR",
-        "pattern": "M?-"
+        "pattern": "/Motor?/M-"
       },
       {
         "netclass": "5V",
@@ -799,8 +799,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "446RE_ws1.kicad_sch",
-        "name": "446RE_ws1",
+        "filename": "446RE_ws1_ver2.kicad_sch",
+        "name": "446RE_ws1_ver2",
         "uuid": "90d66dde-4c24-446a-96c9-d1be50f31bf5"
       }
     ],
@@ -810,7 +810,7 @@
   "sheets": [
     [
       "90d66dde-4c24-446a-96c9-d1be50f31bf5",
-      "446RE_ws1"
+      "446RE_ws1_ver2"
     ]
   ],
   "text_variables": {},
